@@ -196,7 +196,8 @@ YouTubeKiosk.prototype.createVideoEmbed = function() {
         '&modestbranding=1' +    // Less branding
         '&playsinline=1' +       // Play inline
         '&iv_load_policy=3' +    // Hide annotations
-        '&disablekb=1';          // Disable keyboard
+        '&disablekb=1'; +          // Disable keyboard
+        '&cc_load_policy=0'        //Disable Subtitle
     
     // Start muted (required for autoplay on most devices)
     videoUrl += '&mute=1';
